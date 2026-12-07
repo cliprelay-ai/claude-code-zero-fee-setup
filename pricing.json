@@ -1,0 +1,17 @@
+{
+  "asOf": "2026-12-07",
+  "model": "claude-sonnet-5-5",
+  "unit": "per_1m_tokens",
+  "retail": {
+    "input": 0.7,
+    "output": 3.5,
+    "cachedInput": 0.035,
+    "cacheWrite": 0.875
+  },
+  "official": {
+    "input": 2,
+    "output": 10,
+    "cachedInput": 0.1,
+    "cacheWrite": 2.5
+  }
+}
